@@ -4,7 +4,7 @@
 
 Built for the CoinGecko "Long Tail" Hackathon (Trading & Financial Markets track) on Superteam Earn. This project was created from scratch during the hackathon period (December 2026).
 
-**Live demo:** <!-- DEMO_URL -->https://coingecko-longtail-screener.pages.dev/ (placeholder — updated on deploy)
+**Live demo:** https://longtail-screener.pages.dev/
 
 ---
 
