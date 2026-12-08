@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long-Tail Fragility Screener — Solana</title>
+<style>
+  body { background:#0d1117; color:#d6dde6; font:14px/1.5 -apple-system,'Segoe UI',Roboto,sans-serif; margin:0; padding:24px; }
+  h1 { font-size:20px; margin:0 0 4px; } h2 { font-size:15px; margin:28px 0 8px; color:#f0f4f8; }
+  .sub { color:#8b98a5; margin:0 0 16px; }
+  .stats { display:flex; gap:24px; flex-wrap:wrap; margin:16px 0; }
+  .stat b { display:block; font-size:22px; color:#fff; }
+  .stat span { color:#8b98a5; font-size:12px; }
+  table { border-collapse:collapse; width:100%; max-width:980px; }
+  th, td { text-align:left; padding:6px 10px; border-bottom:1px solid #21262d; font-variant-numeric:tabular-nums; }
+  th { color:#8b98a5; font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .score { color:#ffb454; font-weight:700; } .neg { color:#ff7b72; } .pos { color:#3fb950; } .mut { color:#8b98a5; }
+  footer { margin-top:32px; color:#8b98a5; font-size:12px; }
+  a { color:#58a6ff; }
+</style></head><body>
+<h1>Solana Long-Tail Fragility Screener</h1>
+<p class="sub">Thin liquidity, churn and violent moves get flagged <i>before</i> they unwind.
+Every flag is written to a decision log and graded against what the price did next. Updated 2026-12-08 10:47 UTC.</p>
+<div class="stats">
+  <div class="stat"><b>46</b><span>pools scored</span></div>
+  <div class="stat"><b>421</b><span>fragility calls logged</span></div>
+  <div class="stat"><b>227/416</b><span>calls down after 1h</span></div>
+</div>
+<h2>Highest fragility right now</h2>
+<table><tr><th>Score</th><th>Pool</th><th>Liquidity</th><th>FDV</th><th>24h</th><th>Age</th></tr>
+<tr><td class='score'>55</td><td>ballhog / SOL</td><td>$19,939</td><td>$84,056</td><td class='pos'>+225.8%</td><td>9.1h</td></tr>
+<tr><td class='score'>55</td><td>SANTAHAT / SOL</td><td>$32,423</td><td>$176,181</td><td class='pos'>+694.7%</td><td>17.5h</td></tr>
+<tr><td class='score'>55</td><td>Poppy / SOL</td><td>$36,918</td><td>$239,640</td><td class='pos'>+975.3%</td><td>19.4h</td></tr>
+<tr><td class='score'>45</td><td>MIM / SOL</td><td>$31,679</td><td>$221,050</td><td class='pos'>+56.3%</td><td>5.7h</td></tr>
+<tr><td class='score'>45</td><td>BitJesus / SOL</td><td>$22,203</td><td>$115,465</td><td class='pos'>+60.0%</td><td>9.8h</td></tr>
+<tr><td class='score'>45</td><td>ARS / SOL</td><td>$4,654</td><td>$5,969</td><td class='neg'>-74.8%</td><td>11.2h</td></tr>
+<tr><td class='score'>35</td><td>Smug / SOL</td><td>$5,957</td><td>$9,644</td><td class='neg'>-65.0%</td><td>25.4h</td></tr>
+<tr><td class='score'>35</td><td>LAURA / SOL</td><td>$2,099</td><td>$1,989</td><td class='neg'>-100.0%</td><td>34.0h</td></tr>
+<tr><td class='score'>32</td><td>SATINU / SOL</td><td>$52,522</td><td>$546,414</td><td class='pos'>+8.9%</td><td>30.0h</td></tr>
+<tr><td class='score'>30</td><td>TRUMP / USDC</td><td>$3,320,179</td><td>$757,223,604</td><td class='pos'>+0.7%</td><td>16539.9h</td></tr>
+<tr><td class='score'>30</td><td>STONK / SOL</td><td>$454,906</td><td>$42,474,156</td><td class='pos'>+14.3%</td><td>2831.9h</td></tr>
+<tr><td class='score'>30</td><td>Pistacio / SOL</td><td>$38,986</td><td>$117,591</td><td class='pos'>+190.2%</td><td>2511.4h</td></tr>
+<tr><td class='score'>30</td><td>CASH / USDC</td><td>$2,661,173</td><td>$136,345,217</td><td class='pos'>+0.1%</td><td>5314.7h</td></tr>
+<tr><td class='score'>30</td><td>BP / USDC</td><td>$856,016</td><td>$625,287,420</td><td class='neg'>-4.8%</td><td>6238.1h</td></tr>
+<tr><td class='score'>30</td><td>BITCOINER / WBTC</td><td>$35,318</td><td>$139,140</td><td class='neg'>-31.8%</td><td>33.7h</td></tr>
+<tr><td class='score'>30</td><td>ANSEM / SOL</td><td>$118,006</td><td>$21,333,622</td><td class='pos'>+25.0%</td><td>3916.1h</td></tr>
+<tr><td class='score'>27</td><td>QBTC / SOL</td><td>$15,519</td><td>$59,518</td><td class='neg'>-65.8%</td><td>42.0h</td></tr>
+<tr><td class='score'>27</td><td>MINT / SOL</td><td>$15,220</td><td>$51,280</td><td class='neg'>-58.2%</td><td>47.8h</td></tr>
+<tr><td class='score'>27</td><td>Blip / WBTC</td><td>$46,158</td><td>$228,625</td><td class='neg'>-51.2%</td><td>46.3h</td></tr>
+<tr><td class='score'>22</td><td>LIANG / SOL</td><td>$41,422</td><td>$317,978</td><td class='pos'>+166.5%</td><td>129.7h</td></tr>
+<tr><td class='score'>20</td><td>ZEC / SOL</td><td>$2,837,556</td><td>$80,105,024</td><td class='neg'>-7.5%</td><td>5120.2h</td></tr>
+<tr><td class='score'>20</td><td>USELESS / SOL</td><td>$2,330,830</td><td>$84,084,195</td><td class='pos'>+6.1%</td><td>5314.7h</td></tr>
+<tr><td class='score'>20</td><td>STONK / SOL</td><td>$926,409</td><td>$42,591,744</td><td class='pos'>+14.2%</td><td>3006.8h</td></tr>
+<tr><td class='score'>20</td><td>SI / NVDAx</td><td>$478,705</td><td>$15,645,089</td><td class='neg'>-3.8%</td><td>1867.0h</td></tr>
+<tr><td class='score'>20</td><td>CLAUDIA / SOL</td><td>$519,137</td><td>$11,946,564</td><td class='pos'>+14.9%</td><td>1497.0h</td></tr></table>
+<h2>Decision log — every call, graded in public</h2>
+<table><tr><th>Time</th><th>Pool</th><th>Score</th><th>Liquidity</th><th>Forward return</th></tr>
+<tr><td>12-08 10:27Z</td><td>ballhog / SOL</td><td class='score'>55</td><td>$19,939</td><td><span class='mut'>pending</span></td></tr>
+<tr><td>12-08 10:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$32,423</td><td><span class='mut'>pending</span></td></tr>
+<tr><td>12-08 10:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$36,918</td><td><span class='mut'>pending</span></td></tr>
+<tr><td>12-08 10:27Z</td><td>SANTAHAT / SOL</td><td class='score'>50</td><td>$0</td><td><span class='mut'>pending</span></td></tr>
+<tr><td>12-08 10:27Z</td><td>PAID / SOL</td><td class='score'>50</td><td>$1,376</td><td><span class='mut'>pending</span></td></tr>
+<tr><td>12-08 09:27Z</td><td>PAID / SOL</td><td class='score'>60</td><td>$0</td><td>1h <b class='neg'>-96.9%</b></td></tr>
+<tr><td>12-08 09:27Z</td><td>ballhog / SOL</td><td class='score'>55</td><td>$19,254</td><td>1h <b class='pos'>+4.8%</b></td></tr>
+<tr><td>12-08 09:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$33,553</td><td>1h <b class='neg'>-6.5%</b></td></tr>
+<tr><td>12-08 09:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$36,901</td><td>1h <b class='pos'>+1.6%</b></td></tr>
+<tr><td>12-08 08:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$34,763</td><td>1h <b class='neg'>-7.5%</b></td></tr>
+<tr><td>12-08 08:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$32,399</td><td>1h <b class='pos'>+23.6%</b></td></tr>
+<tr><td>12-08 08:27Z</td><td>ballhog / SOL</td><td class='score'>50</td><td>$17,061</td><td>1h <b class='pos'>+24.4%</b></td></tr>
+<tr><td>12-08 08:27Z</td><td>ZRX / SOL</td><td class='score'>50</td><td>$611</td><td>1h <b class='pos'>+783.9%</b></td></tr>
+<tr><td>12-08 08:27Z</td><td>JOBs / SOL</td><td class='score'>50</td><td>$20</td><td>1h <b class='pos'>+64.5%</b></td></tr>
+<tr><td>12-08 07:27Z</td><td>WAJ / SOL</td><td class='score'>65</td><td>$4,388</td><td>1h <b class='neg'>-100.0%</b></td></tr>
+<tr><td>12-08 07:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$32,555</td><td>1h <b class='pos'>+12.8%</b></td></tr>
+<tr><td>12-08 07:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$35,455</td><td>1h <b class='neg'>-14.1%</b></td></tr>
+<tr><td>12-08 07:27Z</td><td>ALM / SOL</td><td class='score'>50</td><td>$0</td><td>1h <b class='neg'>-33.1%</b></td></tr>
+<tr><td>12-08 06:27Z</td><td>YELLOW / SOL</td><td class='score'>55</td><td>$0</td><td>1h <b class='neg'>-88.9%</b></td></tr>
+<tr><td>12-08 06:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$34,283</td><td>1h <b class='neg'>-6.8%</b></td></tr>
+<tr><td>12-08 06:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$35,122</td><td>1h <b class='neg'>-2.0%</b></td></tr>
+<tr><td>12-08 06:27Z</td><td>YELLOW / SOL</td><td class='score'>50</td><td>$0</td><td>1h <b class='neg'>-87.2%</b></td></tr>
+<tr><td>12-08 06:27Z</td><td>YELLOW / SOL</td><td class='score'>50</td><td>$3</td><td>1h <b class='pos'>+0.0%</b></td></tr>
+<tr><td>12-08 05:27Z</td><td>ALM / SOL</td><td class='score'>65</td><td>$0</td><td>1h <b class='neg'>-80.3%</b></td></tr>
+<tr><td>12-08 05:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$29,650</td><td>1h <b class='pos'>+24.4%</b></td></tr>
+<tr><td>12-08 05:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$38,213</td><td>1h <b class='neg'>-13.6%</b></td></tr>
+<tr><td>12-08 05:27Z</td><td>fred / SOL</td><td class='score'>50</td><td>$1</td><td>1h <b class='neg'>-98.8%</b></td></tr>
+<tr><td>12-08 05:27Z</td><td>SATINU / SOL</td><td class='score'>50</td><td>$22,736</td><td>1h <b class='pos'>+259497.5%</b></td></tr>
+<tr><td>12-08 05:27Z</td><td>CRYPTO / SOL</td><td class='score'>50</td><td>$1,865</td><td>1h <b class='neg'>-100.0%</b></td></tr>
+<tr><td>12-08 04:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$26,905</td><td>1h <b class='pos'>+23.4%</b> · 6h <b class='pos'>+38.8%</b></td></tr>
+<tr><td>12-08 04:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$41,096</td><td>1h <b class='neg'>-12.7%</b> · 6h <b class='neg'>-19.2%</b></td></tr>
+<tr><td>12-08 04:27Z</td><td>ANIMATES / SOL</td><td class='score'>55</td><td>$0</td><td>1h <b class='neg'>-60.7%</b> · 6h <b class='neg'>-60.7%</b></td></tr>
+<tr><td>12-08 04:27Z</td><td>SATINU / SOL</td><td class='score'>50</td><td>$97,682</td><td>1h <b class='neg'>-6.8%</b> · 6h <b class='neg'>-70.9%</b></td></tr>
+<tr><td>12-08 04:27Z</td><td>Animates / SOL</td><td class='score'>50</td><td>$2</td><td>1h <b class='neg'>-98.2%</b> · 6h <b class='neg'>-98.2%</b></td></tr>
+<tr><td>12-08 03:27Z</td><td>SHIMBUN / SOL</td><td class='score'>65</td><td>$0</td><td>1h <b class='neg'>-89.9%</b> · 6h <b class='neg'>-89.9%</b></td></tr>
+<tr><td>12-08 03:27Z</td><td>SATINU / SOL</td><td class='score'>60</td><td>$120,842</td><td>1h <b class='neg'>-35.0%</b> · 6h <b class='neg'>-76.6%</b></td></tr>
+<tr><td>12-08 03:27Z</td><td>SANTAHAT / SOL</td><td class='score'>55</td><td>$24,863</td><td>1h <b class='pos'>+16.0%</b> · 6h <b class='pos'>+72.2%</b></td></tr>
+<tr><td>12-08 03:27Z</td><td>Poppy / SOL</td><td class='score'>55</td><td>$42,358</td><td>1h <b class='neg'>-6.5%</b> · 6h <b class='neg'>-25.7%</b></td></tr>
+<tr><td>12-08 03:27Z</td><td>mihao / ABTC</td><td class='score'>50</td><td>$4</td><td>1h <b class='pos'>+0.0%</b> · 6h <b class='pos'>+0.0%</b></td></tr>
+<tr><td>12-08 02:27Z</td><td>BITCOINER / SOL</td><td class='score'>65</td><td>$24,880</td><td>1h <b class='neg'>-100.0%</b> · 6h <b class='neg'>-100.0%</b></td></tr></table>
+<footer>Data: CoinGecko Onchain API (Solana network). Scores are a transparent ruleset —
+liquidity/FDV depth, volume churn, pool age, 24h move, one-sided flow. Not financial advice.</footer>
+</body></html>

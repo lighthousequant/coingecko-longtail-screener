@@ -1,0 +1,20 @@
+# Secrets — never commit a real key
+.env
+.env.*
+!.env.example
+*api_key*
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.pyc
+
+# Raw API snapshots accumulate hourly in the working copy; only the two
+# bundled sample snapshots are tracked as example input.
+data/snapshot-*.json
+!data/snapshot-trending_pools-20261208T102717Z.json
+!data/snapshot-new_pools-20261208T102717Z.json
+
+# Tracker scratch file
+data/*.tmp
