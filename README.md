@@ -19,13 +19,13 @@ Existing screeners show *what is hot*. Almost none show *what is fragile*, and n
 
 ## Does it work? The log grades itself
 
-Live run, 2026-12-04 → 2026-12-08 (data in `data/decisions.jsonl`, regenerate anytime):
+Live run, 2026-12-04 → 2026-12-09 (data in `data/decisions.jsonl`, regenerate anytime):
 
 | Horizon | Calls graded | Price fell after the flag |
 |---|---|---|
-| 1h | 416 | 54.6% |
-| 6h | 392 | 65.3% |
-| 24h | 294 | **81.6%** |
+| 1h | 484 | 54.5% |
+| 6h | 471 | 65.4% |
+| 24h | 428 | **82.0%** |
 
 A FRAGILE call is vindicated when the price falls. The raw numbers stay in the log either way — including the calls that were wrong.
 
@@ -94,7 +94,7 @@ open web/index.html             # or just read the hosted demo
 ```
 
 No key handy? The repo ships with real sample data — `data/decisions.jsonl`
-(421 graded calls) plus one snapshot pair — so `build_dashboard.py` and the
+(490 logged calls, 484 of them graded at 1h so far) plus one snapshot pair — so `build_dashboard.py` and the
 scoring function work offline out of the box.
 
 ## Repository layout
