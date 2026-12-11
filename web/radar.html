@@ -42,12 +42,26 @@
 3. One, six and twenty-four hours later, each call is graded against the actual price. Wins and misses both stay on the page.</p>
 <p>Full live board and decision log: <a href="./">longtail-screener.pages.dev</a></p>
 
+<h2>What a flag looks like</h2>
+<p>Every flag carries its markers — you see <i>why</i> a pool was flagged, not just a score:</p>
+<table><tr><th>Marker</th><th>What it tells you</th><th>Free</th><th>Alerts</th></tr>
+<tr><td>Fragility score</td><td>Overall risk grade, 0–100</td><td>✓</td><td>✓</td></tr>
+<tr><td>Liquidity &amp; pool age</td><td>How thin, how newborn</td><td>✓</td><td>✓</td></tr>
+<tr><td>24h move</td><td>How violent the run already was</td><td>✓</td><td>✓</td></tr>
+<tr><td>Score breakdown</td><td>Thin liquidity / churn / newborn / violent move / one-sided flow, item by item</td><td>—</td><td>✓</td></tr>
+<tr><td>Churn &amp; flow markers</td><td>Volume-to-FDV churn, buy/sell imbalance</td><td>—</td><td>✓</td></tr>
+<tr><td>Real-time push</td><td>Alert the minute a pool is flagged, not next morning</td><td>—</td><td>✓</td></tr>
+<tr><td>Invalidation level</td><td>The price/structure that cancels the flag</td><td>—</td><td>✓</td></tr>
+<tr><td>Watchlist alerts</td><td>Get pinged only when <i>your</i> coins get flagged</td><td>—</td><td>✓</td></tr>
+<tr><td>Full decision log</td><td>Every call ever made, graded 1h / 6h / 24h</td><td>Summary</td><td>✓</td></tr>
+</table>
+
 <h2>Pricing</h2>
 <div class="plans">
   <div class="plan"><b>Free</b><div class="price">$0</div>
-    <ul><li>Daily fragile Top 5</li><li>Yesterday's graded results</li><li>Posted in Telegram &amp; X</li></ul></div>
+    <ul><li>Daily fragile Top 5 with score, liquidity, age &amp; 24h markers</li><li>Yesterday's graded results</li><li>Posted in Telegram &amp; X</li></ul></div>
   <div class="plan hot"><b>Alerts</b><div class="price">$19<span style="font-size:14px;color:var(--mut)">/month</span></div>
-    <ul><li>Real-time fragility alerts, private push</li><li>Trigger reason + invalidation level</li><li>Full decision-log access</li></ul></div>
+    <ul><li>Everything in Free, in real time</li><li>Full marker breakdown + invalidation level</li><li>Watchlist alerts for your own coins</li><li>Complete decision-log access</li></ul></div>
 </div>
 
 <a class="cta" href="https://t.me/lighthouse_quant_group">Join the free daily list on Telegram</a>
