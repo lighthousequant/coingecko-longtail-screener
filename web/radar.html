@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lighthouse Risk Radar — Know which coins to avoid today</title>
+<meta name="description" content="A fragility scanner for Solana long-tail pools. Every flag is logged and graded in public: 78.6% of flagged pools were down 24 hours later.">
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#21262d;--text:#e6edf3;--mut:#8b98a5;--acc:#ffb454;--red:#ff7b72;--grn:#3fb950}
+  *{box-sizing:border-box} body{background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,'Segoe UI',Roboto,sans-serif;margin:0}
+  .wrap{max-width:880px;margin:0 auto;padding:32px 20px 64px}
+  .brand{font-size:12px;letter-spacing:3px;color:var(--acc);font-weight:700}
+  h1{font-size:40px;line-height:1.2;margin:16px 0 12px}
+  .lead{color:var(--mut);font-size:18px;max-width:640px}
+  .stats{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0}
+  .stat{flex:1;min-width:180px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .stat b{display:block;font-size:32px} .stat span{color:var(--mut);font-size:13px}
+  h2{font-size:22px;margin:40px 0 10px}
+  p{color:var(--mut)} table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+  th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  .score{color:var(--acc);font-weight:700}.neg{color:var(--red)}.pos{color:var(--grn)}
+  .plans{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px}
+  .plan{flex:1;min-width:240px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .plan.hot{border:2px solid var(--acc)} .price{font-size:30px;font-weight:800;margin:8px 0}
+  .plan ul{color:var(--mut);padding-left:18px;margin:8px 0}
+  .cta{display:block;text-align:center;background:var(--acc);color:#1a1205;font-weight:700;font-size:17px;padding:15px;border-radius:12px;text-decoration:none;margin-top:28px}
+  footer{margin-top:44px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+  a{color:#58a6ff}
+</style></head><body><div class="wrap">
+<div class="brand">LIGHTHOUSE QUANT · RISK RADAR</div>
+<h1>Know which coins to avoid today.<br>Before they unwind.</h1>
+<p class="lead">We don't call tops, promise returns, or sell signals. Our scanner watches Solana long-tail pools around the clock and flags the fragile ones — thin liquidity, violent churn, newborn pools. Every flag is timestamped, logged, and graded in public.</p>
+
+<div class="stats">
+  <div class="stat"><b>78.6%</b><span>of flagged pools were down 24h later (598 graded calls)</span></div>
+  <div class="stat"><b>710</b><span>fragility calls logged, none deleted</span></div>
+  <div class="stat"><b>55.4% / 66.7%</b><span>down after 1h / 6h — the longer you wait, the worse it gets</span></div>
+</div>
+
+<h2>How it works</h2>
+<p>1. The scanner scores every pool on liquidity depth, churn, pool age, move violence and one-sided flow.<br>
+2. Pools that cross the fragility threshold get flagged and written to the decision log with a timestamp.<br>
+3. One, six and twenty-four hours later, each call is graded against the actual price. Wins and misses both stay on the page.</p>
+<p>Full live board and decision log: <a href="./">longtail-screener.pages.dev</a></p>
+
+<h2>Pricing</h2>
+<div class="plans">
+  <div class="plan"><b>Free</b><div class="price">$0</div>
+    <ul><li>Daily fragile Top 5</li><li>Yesterday's graded results</li><li>Posted in Telegram &amp; X</li></ul></div>
+  <div class="plan hot"><b>Alerts</b><div class="price">$19<span style="font-size:14px;color:var(--mut)">/month</span></div>
+    <ul><li>Real-time fragility alerts, private push</li><li>Trigger reason + invalidation level</li><li>Full decision-log access</li></ul></div>
+</div>
+
+<a class="cta" href="https://t.me/lighthouse_quant_group">Join the free daily list on Telegram</a>
+
+<footer>Risk Radar is a risk-filtering tool, not investment advice. A flag does not guarantee a drop; no flag does not mean safe. Past grading results do not predict future outcomes. Built by Lighthouse Quant.</footer>
+</div></body></html>
